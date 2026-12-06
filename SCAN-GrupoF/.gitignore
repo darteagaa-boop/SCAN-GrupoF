@@ -1,0 +1,15 @@
+# Archivos de Visual Studio y de compilacion que no se suben
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.log
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+TestResults/
+*.nupkg
+packages/
