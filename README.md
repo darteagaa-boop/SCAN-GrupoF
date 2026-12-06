@@ -1,0 +1,2 @@
+# SCAN-GrupoF
+Validación & Verificación
